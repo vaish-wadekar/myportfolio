@@ -4,6 +4,8 @@ import { motion } from 'framer-motion';
 const Skills: React.FC = () => {
   const technicalSkills = [
     { name: 'React JS', icon: '/assets/ReactIcon.png', percent: 80 },
+    { name: 'Javascript', icon: '/assets/JavascriptIcon.png', percent: 80 },
+    { name: 'TypeScript', icon: '/assets/TypeScriptIcon.png', percent: 80 },
     { name: 'Node JS', icon: '/assets/Node.js.png', percent: 60 },
     { name: 'Mongo DB', icon: '/assets/MongoDB.png', percent: 70 },
     { name: 'Tailwind CSS', icon: '/assets/Tailwind CSS.png', percent: 90 },
@@ -20,7 +22,7 @@ const Skills: React.FC = () => {
   return (
     <section id="skills" className="bg-[#121420] py-24 px-8 text-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto relative z-10">
-        <motion.h2 
+        <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -31,7 +33,7 @@ const Skills: React.FC = () => {
 
         <div className="flex flex-col md:flex-row justify-between gap-16">
           {/* Technical Skills */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -65,7 +67,7 @@ const Skills: React.FC = () => {
           </motion.div>
 
           {/* Professional Skills */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -77,8 +79,8 @@ const Skills: React.FC = () => {
             </h3>
             <div className="grid grid-cols-2 gap-10 justify-items-center">
               {professionalSkills.map((skill, index) => (
-                <motion.div 
-                  key={index} 
+                <motion.div
+                  key={index}
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
